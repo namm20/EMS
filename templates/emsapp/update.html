@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% block content %}
+    <h2>Employee List</h2>
+    <form method="post">
+        {% csrf_token %}
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" placeholder="Enter the Employee's Name" value="{{emp.name}}"><br><br>
+        
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" placeholder="Enter the Employee's Mail ID" value="{{emp.email}}"><br><br>
+        
+        <label for="department">Department:</label><br>
+        <input type="text" id="department" name="department" placeholder="Enter the Department" value="{{emp.department}}"><br><br>
+        
+        <label for="salary">Salary:</label><br>
+        <input type="number" id="salary" name="salary" placeholder="Enter the Salary Amount" value="{{emp.salary}}"><br><br>
+        
+        <button type="submit">Update Employee</button>
+    </form>
+ 
+{% endblock %}
